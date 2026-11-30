@@ -20,6 +20,8 @@ The original Assignment 2 prompt is kept in the commit history (commit "Preserve
   the recommendation and can then hand you straight into planning the chosen destination.
 - **Switching activities:** you can switch at any time in your own words. The planner carries forward details you've
   already given (trip type, duration, dates, budget, interests, destinations) instead of asking again.
+- **Stays on topic:** if you ask about something unrelated to travel (news, coding, homework), it politely declines,
+  shows the menu, and offers to continue where you left off.
 - **Side questions and corrections:** it answers brief related questions and returns to where you were, and it updates
   details if you correct them (for example, a new budget).
 
